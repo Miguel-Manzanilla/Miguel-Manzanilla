@@ -18,8 +18,7 @@
 
 <h3 align="left">⚙️ &nbsp;Resumen de GitHub:</h3>
 <p align="center">
-<a href="https://github.com/Miguel-Manzanilla">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Miguel-Manzanilla&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Miguel-Manzanilla&layout=compact&langs_count=8&theme=algolia"/>
-</a>
+  <img height="180" src="./profile-summary-card-output/github/3-stats.svg" />
+  <img height="180" src="./profile-summary-card-output/github/2-most-commit-language.svg" />
+  <img height="180" src="./profile-summary-card-output/github/1-repos-per-language.svg" />
 </p>
